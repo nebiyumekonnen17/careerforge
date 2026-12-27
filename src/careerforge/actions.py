@@ -7,12 +7,8 @@ import json
 
 
 WRITE_ACTIONS = {
-    "publish_post",
-    "schedule_post",
-    "send_message",
-    "send_connection_request",
-    "submit_application",
-    "edit_profile",
+    "publish_post", "schedule_post", "send_message",
+    "send_connection_request", "submit_application", "edit_profile",
 }
 
 
@@ -34,5 +30,4 @@ class ActionRequest:
 
 
 def create_request(action: str, target: dict[str, Any], payload: dict[str, Any]) -> ActionRequest:
-    """Create a request that stays blocked until explicitly approved."""
     return ActionRequest(action=action, target=target, payload=payload)
