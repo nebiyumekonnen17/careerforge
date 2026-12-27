@@ -1,26 +1,22 @@
 # CareerForge
 
-CareerForge is an open-source, platform-independent AI career assistant for creating professional content, building meaningful connections, discovering relevant opportunities, preparing applications, and practicing interviews.
+CareerForge is an open source AI career assistant for professional writing, networking, job search, applications, and interview preparation.
 
-## Safety first
+The first release is draft only. It helps users prepare work and keeps them in control of every action that would reach another person or service.
 
-CareerForge prepares actions; the user remains in control. Publishing, messaging, connection requests, profile edits, and job submissions require explicit approval. Credentials and access tokens must never be committed to this repository.
+## Try it locally
 
-## Project status
+```bash
+python -m venv .venv
+python -m pip install -e .
+careerforge draft-post "What I learned from my latest project"
+careerforge request publish_post --service linkedin --text "A draft post goes here"
+```
 
-This repository contains the initial foundation: shared agent behavior, approval rules, platform adapters, and documentation. LinkedIn OAuth and publishing are planned for a later milestone.
+The request remains blocked until the user approves it. Nothing is sent to LinkedIn by this release.
 
 ## Planned integrations
 
-- Claude Code skills
-- OpenAI Codex skills
-- MCP-compatible clients
-- LinkedIn OAuth and publishing
-- GitHub project analysis
-- Job sources and application tracking
+Claude Code, OpenAI Codex, MCP clients, LinkedIn, GitHub, job sources, email, and calendar tools.
 
-See [docs/setup.md](docs/setup.md), [docs/architecture.md](docs/architecture.md), and [ROADMAP.md](ROADMAP.md).
-
-## License
-
-MIT License. See [LICENSE](LICENSE).
+See the documentation folder for the project status, architecture, approval rules, setup, and security guidance.
